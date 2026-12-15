@@ -5,10 +5,22 @@ on:
     # Asks for every 10 minutes at odd minutes. The old "*/3" asked for 480 runs
     # a day and GitHub delivered about three (Actions history, 23-25 Nov 2026).
     # This schedule fares no better: 1 to 3 runs a day from 25 Nov to 15 Dec
-    # 2026, gaps up to 26 hours. So the site says "updated daily" and shows the
-    # feed's generatedAt time. Do not advertise a faster rate unless something
-    # outside GitHub's scheduler (e.g. a Vercel cron calling workflow_dispatch)
-    # is added and proven.
+    # 2026, gaps up to 26 hours.
+    #
+    # So the schedule is now only the starter motor. From 16 Dec 2026 every run
+    # ends with the "chain" job below, which waits 50 minutes and then starts
+    # the next run itself (workflow_dispatch with the built-in token, the same
+    # trick jemena-outages uses for its 15-minute retry). That gives a refresh
+    # about every 52 minutes without relying on GitHub's scheduler. If the
+    # chain ever breaks (a cancelled or failed run), the next scheduled run or
+    # push restarts it.
+    #
+    # The site still says "updated daily" and shows the feed's generatedAt
+    # time. Change the wording to "hourly" only after the chain has held for a
+    # few days (check the "data: refresh" commits).
+    #
+    # To pause the chain: set the repo variable REFRESH_CHAIN to "off"
+    # (Settings > Secrets and variables > Actions > Variables).
     - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
   push:
@@ -19,6 +31,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: refresh-outages
@@ -60,3 +73,22 @@ jobs:
           done
           echo "Push failed after 5 attempts"
           exit 1
+
+  # Starts the next refresh about 50 minutes after this one, so the feed is
+  # refreshed roughly hourly whatever GitHub's scheduler does. One chain only:
+  # the concurrency group above cancels this waiting run as soon as any newer
+  # run (scheduled, pushed or chained) starts, and that newer run carries on.
+  chain:
+    needs: refresh
+    if: ${{ !cancelled() && vars.REFRESH_CHAIN != 'off' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      actions: write
+    steps:
+      - name: Wait 50 minutes
+        run: sleep 3000
+      - name: Start the next refresh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run refresh.yml --repo "$GITHUB_REPOSITORY" --ref main
