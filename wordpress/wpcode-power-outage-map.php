@@ -298,7 +298,7 @@ if ( ! function_exists( 'nx_po_tz' ) ) {
 			return '';
 		}
 		$at = ( new DateTimeImmutable( $d['generatedAt'] ) )->setTimezone( nx_po_tz() );
-		return '<time datetime="' . esc_attr( gmdate( 'c', $at->getTimestamp() ) ) . '">' . esc_html( $at->format( 'D j M, g:i a' ) ) . '</time>';
+		return '<time datetime="' . esc_attr( gmdate( 'c', $at->getTimestamp() ) ) . '">' . esc_html( $at->format( 'D j M, g:i a T' ) ) . '</time>';
 	}
 
 	function nx_po_is_old( $d ) {
@@ -307,9 +307,9 @@ if ( ! function_exists( 'nx_po_tz' ) ) {
 
 	function nx_po_css() {
 		return '<style id="nx-po-css">
-.nx-po-top{margin:8px 0 18px;max-width:880px}
-.nx-po-top .nx-po-h1{font-size:28px;line-height:1.15;font-weight:700;color:#1E2224;margin:0 0 8px;letter-spacing:-.01em}
-.nx-po-lede{font-size:16px;line-height:1.55;color:#3a4044;margin:0 0 12px}
+.nx-po-top{margin:4px 0 14px;max-width:880px}
+.nx-po-top .nx-po-h1{font-size:26px;line-height:1.15;font-weight:700;color:#1E2224;margin:0 0 6px;letter-spacing:-.01em}
+.nx-po-lede{font-size:16px;line-height:1.5;color:#3a4044;margin:0 0 6px}
 .nx-po-stamp{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:14px;line-height:1.4;color:#3a4044;margin:0}
 .nx-po-stamp strong{color:#1E2224;font-weight:600}
 .nx-po-jump{color:#087A43;font-weight:600;text-decoration:underline;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
@@ -354,10 +354,10 @@ if ( ! function_exists( 'nx_po_tz' ) ) {
 		$h  = nx_po_css();
 		$h .= '<div class="nx-po-top">';
 		$h .= '<h1 class="nx-po-h1">Power outage map for Victoria</h1>';
-		$h .= '<p class="nx-po-lede">Planned and unplanned power outages from all five Victorian electricity distributors on one map. Search your suburb or postcode, or see the planned outages listed by day below the map.</p>';
+		$h .= '<p class="nx-po-lede">Planned and unplanned outages from all five Victorian distributors on one map, with planned outages listed by suburb below it.</p>';
 		$h .= '<p class="nx-po-stamp">';
 		if ( $d ) {
-			$h .= '<span>Updated daily. Last update <strong>' . nx_po_stamp( $d ) . '</strong> Melbourne time.</span>';
+			$h .= '<span>Updated daily. Last update <strong>' . nx_po_stamp( $d ) . '</strong></span>';
 		} else {
 			$h .= '<span>Updated daily.</span>';
 		}
@@ -381,7 +381,7 @@ if ( ! function_exists( 'nx_po_tz' ) ) {
 			if ( ! $u['days'] ) {
 				$h .= '<p class="nx-po-sum">No planned outages are listed for the next ' . (int) NX_PO_DAYS . ' days. Distributors post planned works as they schedule them, so check back. Last update ' . nx_po_stamp( $d ) . '.</p>';
 			} else {
-				$h .= '<p class="nx-po-sum">' . number_format_i18n( $s['outages'] ) . ' planned outages in ' . number_format_i18n( $s['suburbs'] ) . ' areas, affecting ' . number_format_i18n( $s['customers'] ) . ' customers. Last update ' . nx_po_stamp( $d ) . ' Melbourne time.</p>';
+				$h .= '<p class="nx-po-sum">' . number_format_i18n( $s['outages'] ) . ' planned outages in ' . number_format_i18n( $s['suburbs'] ) . ' areas, affecting ' . number_format_i18n( $s['customers'] ) . ' customers. Last update ' . nx_po_stamp( $d ) . '.</p>';
 				$first    = true;
 				foreach ( $u['days'] as $day => $groups ) {
 					// Dates only in the HTML: a cached copy must never call yesterday "today".
