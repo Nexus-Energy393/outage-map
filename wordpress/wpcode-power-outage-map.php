@@ -13,7 +13,8 @@
  *   1 to 3 times a day; it never did every 10 minutes).
  * - Dataset JSON-LD with real dateModified and temporalCoverage, distribution on
  *   this domain at /wp-json/nexus/v1/outages.
- * - Clears this one URL from Varnish when the feed changes.
+ * - Clears this one URL from Breeze's file cache and Varnish when the feed changes
+ *   and at midnight Melbourne time.
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	return;
@@ -152,11 +153,22 @@ if ( ! function_exists( 'nx_po_tz' ) ) {
 		return false;
 	}
 
-	/** Clear just this page from Cloudways Varnish (the URLPURGE call Breeze uses for one URL). */
+	/**
+	 * Clear just this page from Breeze's file cache and from Cloudways Varnish
+	 * (the URLPURGE call Breeze itself uses for one URL; a plain PURGE would empty
+	 * Varnish for the whole site).
+	 */
 	function nx_po_purge_page() {
 		$url = get_permalink( NX_PO_PAGE_ID );
 		if ( ! $url ) {
 			return;
+		}
+		if ( function_exists( 'breeze_purge_local_cache_for_urls' ) && function_exists( 'breeze_get_cache_base_path' ) ) {
+			try {
+				breeze_purge_local_cache_for_urls( array( $url ), breeze_get_cache_base_path() );
+			} catch ( Throwable $e ) {
+				nx_po_log( 'breeze purge failed: ' . $e->getMessage() );
+			}
 		}
 		$p    = wp_parse_url( $url );
 		$path = isset( $p['path'] ) ? $p['path'] : '/';
@@ -557,6 +569,7 @@ add_action(
 					$res = new WP_REST_Response(
 						array(
 							'generatedAt'     => gmdate( 'c', strtotime( $d['generatedAt'] ) ),
+							'checkedAt'       => empty( $d['checkedAt'] ) ? null : gmdate( 'c', (int) $d['checkedAt'] ),
 							'updateFrequency' => 'daily',
 							'page'            => get_permalink( NX_PO_PAGE_ID ),
 							'publisher'       => 'Nexus Generator Hire & Electrical',
