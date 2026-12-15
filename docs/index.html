@@ -3,11 +3,26 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Power Outage Map | Nexus Energy</title>
-<meta name="description" content="Live power outage map for Victoria. Check planned and unplanned outages across Powercor, CitiPower, AusNet, United Energy and Jemena. Updated every 10 minutes." />
-<meta property="og:title" content="Power Outage Map | Nexus Energy" />
-<meta property="og:description" content="Live power outage map for Victoria. Check planned and unplanned outages across Powercor, CitiPower, AusNet, United Energy and Jemena." />
+<title>Power outage map for Victoria | Nexus</title>
+<meta name="description" content="Map of planned and unplanned power outages across Victoria from Powercor, CitiPower, AusNet, United Energy and Jemena. Updated daily, with the time of the last update shown." />
+<!-- This app is published on nexusenergy.au. Search engines and visitors who land
+     here directly are sent to that page, so the domain gets the credit. -->
+<link rel="canonical" href="https://nexusenergy.au/power-outage-map/" />
+<meta property="og:title" content="Power outage map for Victoria | Nexus" />
+<meta property="og:description" content="Map of planned and unplanned power outages across Victoria from Powercor, CitiPower, AusNet, United Energy and Jemena. Updated daily." />
+<meta property="og:url" content="https://nexusenergy.au/power-outage-map/" />
 <meta property="og:type" content="website" />
+<script>
+  // Opened on its own (not framed by nexusenergy.au): go to the real page.
+  // ?standalone=1 keeps the bare app for testing.
+  (function () {
+    try {
+      if (window.self === window.top && !/[?&]standalone=1(&|$)/.test(location.search)) {
+        location.replace("https://nexusenergy.au/power-outage-map/");
+      }
+    } catch (e) {}
+  })();
+</script>
 <link rel="preconnect" href="https://unpkg.com" crossorigin />
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
   integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
@@ -72,7 +87,7 @@
     <div class="nx-stat"><span class="nx-stat-num" data-stat="unplanned">–</span><span class="nx-stat-lbl">Active unplanned outages</span></div>
     <div class="nx-stat"><span class="nx-stat-num" data-stat="planned">–</span><span class="nx-stat-lbl">Planned outages</span></div>
     <div class="nx-stat"><span class="nx-stat-num" data-stat="customers">–</span><span class="nx-stat-lbl">Customers affected</span></div>
-    <div class="nx-stat"><span class="nx-stat-num" data-stat="updated">–</span><span class="nx-stat-lbl">Last data refresh</span></div>
+    <div class="nx-stat"><span class="nx-stat-num" data-stat="updated">–</span><span class="nx-stat-lbl">Data last updated</span></div>
   </div>
 </section>
 <section class="nx-map-section">
@@ -102,7 +117,7 @@
       </div>
       <aside class="nx-side-cta" aria-label="Generator hire support">
         <p class="nx-side-cta-title">Power outage affecting your business?</p>
-        <p class="nx-side-cta-body">Nexus Energy supplies commercial generator hire, electrical connection and fuel support across Victoria.</p>
+        <p class="nx-side-cta-body">Nexus supplies commercial generator hire, electrical connection and fuel support across Victoria.</p>
         <a class="nx-btn nx-btn-primary nx-btn-sm nexus-outage-list-cta-generator-hire" data-cta="list" href="https://nexusenergy.au/diesel-generator-hire/" target="_blank" rel="noopener">Generator hire support</a>
       </aside>
       <h2 class="nx-h2 nx-list-header" id="nx-list-header">Outages shown in current map view</h2>
@@ -116,23 +131,23 @@
     <div>
       <p class="nx-eyebrow nx-eyebrow-light">GENERATOR HIRE · VICTORIA WIDE</p>
       <h2 class="nx-h1">Need temporary power for your business?</h2>
-      <p class="nx-lead">If an outage is affecting your site, Nexus Energy can supply diesel generator hire, electrical connection, cabling and fuel support across Victoria. We support commercial, industrial, construction and essential service sites with planned and emergency power solutions.</p>
+      <p class="nx-lead">If an outage is affecting your site, Nexus can supply diesel generator hire, electrical connection, cabling and fuel support across Victoria. We support commercial, industrial, construction and essential service sites with planned and emergency power solutions.</p>
       <div class="nx-cta-row">
         <a class="nx-btn nx-btn-primary nexus-outage-cta-generator-hire" data-cta="main" href="https://nexusenergy.au/diesel-generator-hire/" target="_blank" rel="noopener">View generator hire options</a>
         <a class="nx-btn nx-btn-ghost nexus-outage-cta-call" data-cta="main-call" href="tel:1300639500">Call 1300 639 500</a>
       </div>
     </div>
     <div class="nx-leadgen-aside">
-      <img src="https://nexusenergy.au/wp-content/uploads/2026/05/nexus-generator-truck-headquarters.png" alt="Nexus Energy generator truck at headquarters loading bay" loading="lazy" width="1672" height="941" />
+      <img src="https://nexusenergy.au/wp-content/uploads/2026/05/nexus-generator-truck-headquarters.png" alt="Nexus generator truck at the Carrum Downs depot loading bay" loading="lazy" width="1672" height="941" />
     </div>
   </div>
 </section>
 <footer class="nx-foot">
   <div class="nx-wrap">
     <p class="nx-disclaimer">
-      Outage information is sourced from electricity distributor websites and may not be real time.
+      Outage information is collected from electricity distributor websites, is updated daily and is not real time.
       For emergencies, fallen powerlines, life support equipment or electrical hazards, contact your
-      electricity distributor or emergency services immediately. Nexus Energy is not an electricity
+      electricity distributor or emergency services immediately. Nexus is not an electricity
       distributor and does not control grid restoration times.
     </p>
     <p class="nx-sources">

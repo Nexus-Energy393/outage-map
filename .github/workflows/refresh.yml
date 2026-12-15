@@ -2,10 +2,13 @@ name: Refresh outage feed
 
 on:
   schedule:
-    # Every 10 minutes at odd minutes. The old "*/3" asked for 480 runs a day
-    # and GitHub delivered about three (Actions history, 23-25 Nov 2026), so
-    # the "live" map was often 8 hours old. Fewer, off-peak slots are the ones
-    # GitHub actually honours.
+    # Asks for every 10 minutes at odd minutes. The old "*/3" asked for 480 runs
+    # a day and GitHub delivered about three (Actions history, 23-25 Nov 2026).
+    # This schedule fares no better: 1 to 3 runs a day from 25 Nov to 15 Dec
+    # 2026, gaps up to 26 hours. So the site says "updated daily" and shows the
+    # feed's generatedAt time. Do not advertise a faster rate unless something
+    # outside GitHub's scheduler (e.g. a Vercel cron calling workflow_dispatch)
+    # is added and proven.
     - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
   push:

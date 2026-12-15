@@ -40,6 +40,12 @@
     const d = parseDate(dt);
     return d ? d.toLocaleString("en-AU", { dateStyle: "medium", timeStyle: "short" }) : "\u2014";
   };
+  // The feed timestamp is UTC; show it in Melbourne time whatever the viewer's clock says.
+  const fmtStamp = (iso) => {
+    const d = iso ? new Date(iso) : null;
+    if (!d || isNaN(d)) return "Not available";
+    return d.toLocaleString("en-AU", { timeZone: "Australia/Melbourne", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+  };
   const pillClass = (t) => t === "planned" ? "planned" : t === "restored" ? "restored" : "unplanned";
   const bullIcon = (t) => L.divIcon({
     className: "",
@@ -294,7 +300,7 @@
     $('[data-stat="unplanned"]').textContent = s.unplanned;
     $('[data-stat="planned"]').textContent = s.planned;
     $('[data-stat="customers"]').textContent = s.customers.toLocaleString("en-AU");
-    $('[data-stat="updated"]').textContent = fmt(s.lastUpdated);
+    $('[data-stat="updated"]').textContent = fmtStamp(s.lastUpdated);
   }
 
   function updateSideCta() {
@@ -322,7 +328,7 @@
       cta.classList.remove("nx-side-cta--alert");
       cta.innerHTML =
         '<p class="nx-side-cta-title">Power outage affecting your business?</p>' +
-        '<p class="nx-side-cta-body">Nexus Energy supplies commercial generator hire, electrical connection and fuel support across Victoria.</p>' +
+        '<p class="nx-side-cta-body">Nexus supplies commercial generator hire, electrical connection and fuel support across Victoria.</p>' +
         '<a class="nx-btn nx-btn-primary nx-btn-sm nexus-outage-list-cta-generator-hire" data-cta="list" href="https://nexusenergy.au/diesel-generator-hire/" target="_blank" rel="noopener">Generator hire support</a>';
     }
   }
@@ -465,8 +471,10 @@
       const r = await fetch(DATA_URL, { cache: "no-store" });
       const j = await r.json();
       state.all = Array.isArray(j) ? j : (j.outages || []);
-      state.lastUpdated = (Array.isArray(j) ? null : j.generatedAt) || new Date().toISOString();
-      announce("Outage data refreshed. " + state.all.length + " outages loaded.");
+      // No timestamp in the feed means we do not know how fresh it is: show a dash, never "now".
+      const stamp = (Array.isArray(j) ? null : j.generatedAt) || null;
+      if (stamp !== state.lastUpdated) announce("Outage data updated. " + state.all.length + " outages loaded.");
+      state.lastUpdated = stamp;
     } catch (err) {
       state.all = [];
       state.lastUpdated = null;
