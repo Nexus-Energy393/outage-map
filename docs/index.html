@@ -3,6 +3,17 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
+<style>
+  /* A framed page is laid out once before its stylesheets arrive. Nothing is
+     drawn from that pass, but Chrome measures the jump from it to the styled
+     page as layout shift (the "body" line in Lighthouse, 0.5 of the 0.74 on
+     16 Dec 2026). So the page stays out of sight until assets/styles.css has
+     loaded, whose first rule shows it. The script below shows it anyway after
+     three seconds, so a stylesheet that fails never leaves a blank page. */
+  html{visibility:hidden}
+  html,body{margin:0;padding:0}
+</style>
+<script>setTimeout(function(){document.documentElement.style.visibility="visible";},3000);</script>
 <title>Power outage map for Victoria | Nexus</title>
 <meta name="description" content="Map of planned and unplanned power outages across Victoria from Powercor, CitiPower, AusNet, United Energy and Jemena. Updated daily, with the time of the last update shown." />
 <!-- This app is published on nexusenergy.au. Search engines and visitors who land
@@ -21,6 +32,13 @@
         location.replace("https://nexusenergy.au/power-outage-map/");
       }
     } catch (e) {}
+    // Framed: say so before the first paint. app.js used to add this class
+    // after the page had drawn, so the in-app heading showed and then
+    // vanished, and everything under it jumped up (most of the layout shift
+    // Lighthouse measured on the page, 16 Dec 2026).
+    try {
+      if (window.self !== window.top) document.documentElement.classList.add("nx-embedded");
+    } catch (e) { document.documentElement.classList.add("nx-embedded"); }
   })();
 </script>
 <link rel="preconnect" href="https://unpkg.com" crossorigin />
@@ -30,7 +48,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=optional" rel="stylesheet" />
 <link rel="stylesheet" href="./assets/styles.css" />
 <style>
       .nx-embedded .nx-hero-intro { display: none !important; }

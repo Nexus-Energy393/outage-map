@@ -1,3 +1,5 @@
+/* Shows the page: index.html keeps it out of sight until this file has loaded (see the note there). */
+html{visibility:visible}
 :root{
   --nx-green:#0bbf64; --nx-green-2:#09a557;
   --nx-grey:#666666; --nx-ink:#0f1115; --nx-ink-2:#1a1d22;
@@ -192,4 +194,44 @@ a{color:inherit}
   .nx-side-cta{padding:12px}
   .nx-side-cta-title{font-size:13.5px}
   .nx-side-cta-body{font-size:12px}
+}
+
+/* === Nothing moves when the data arrives (16 Dec 2026) ===
+   Lighthouse measured a layout shift of 0.74 to 1.19 on phones. Three causes,
+   all inside this app: the heading that vanished once app.js ran (fixed in
+   index.html), the list filling up and pushing the map down the page, and the
+   stats changing from a dash to numbers. */
+
+/* The list is a box of fixed height with its own scroll, so it takes the same
+   room empty, loading or full, and nothing under it moves. */
+.nx-results{height:520px;max-height:520px;overflow:auto}
+
+@media (max-width: 960px){
+  /* On a phone the map comes first, under the search and the stats, with the
+     filters and the list as the sheet below it (what the rounded top and the
+     grab handle on .nx-side were drawn for). Before this the map sat under
+     the whole list: 56 outages put it 6,000 pixels down. */
+  .nx-map-grid > .nx-map{order:-1}
+  .nx-results{height:440px;max-height:440px}
+}
+
+/* Each stat holds the height of its value from the first paint. The time of
+   the last update can wrap to two lines on a narrow phone. */
+.nx-stat-num{min-height:1.1em}
+@media (max-width: 640px){
+  .nx-stat-num{min-height:2.4em;display:flex;align-items:flex-end}
+}
+
+
+/* The stats grid sets its own padding, which wiped the side gutter of the
+   wrap it sits in: on a phone the numbers touched the edge of the screen. */
+.nx-stats-grid{padding-left:24px;padding-right:24px}
+@media (max-width: 960px){ .nx-stats-grid{padding-left:16px;padding-right:16px} }
+
+/* Framed on nexusenergy.au the frame is 1200 pixels tall, so "54vh" made the
+   map 648 pixels: taller than most of a phone's screen, and a finger on a map
+   pans the map instead of scrolling the page. In the frame the map is half a
+   phone screen, which is what 54vh was meant to be. */
+@media (max-width: 960px){
+  .nx-embedded .nx-map{height:420px;min-height:0}
 }
