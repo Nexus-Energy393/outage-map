@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:49:14.503681+00:00",
+  "generatedAt": "2026-12-24T17:39:42.692424+00:00",
   "outages": [
     {
       "id": "cppc-2437767-1",
@@ -14,7 +14,7 @@
       "areaDescription": "FLINDERS STREET, MELBOURNE",
       "customersAffected": 1,
       "reportedAt": "2026-12-25T00:27:00",
-      "estimatedRestoration": "2026-12-25T05:00:00",
+      "estimatedRestoration": "2026-12-25T08:00:00",
       "crewStatus": "Outage Reported",
       "latitude": -37.82091529014164,
       "longitude": 144.9567214806509,
@@ -317,7 +317,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T16:49:12.311473+00:00"
+      "lastUpdated": "2026-12-24T17:39:40.528127+00:00"
     },
     {
       "id": "cppc-2437757-1",
@@ -332,7 +332,7 @@
       "areaDescription": "THE AVENUE, WINDSOR",
       "customersAffected": 1,
       "reportedAt": "2026-12-24T21:51:00",
-      "estimatedRestoration": "2026-12-25T04:30:00",
+      "estimatedRestoration": "2026-12-25T06:30:00",
       "crewStatus": "Outage Reported",
       "latitude": -37.856221242272476,
       "longitude": 144.99754143021192,
@@ -635,7 +635,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T16:49:12.311529+00:00"
+      "lastUpdated": "2026-12-24T17:39:40.528176+00:00"
     },
     {
       "id": "cppc-F-16417-i",
@@ -953,7 +953,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T16:49:12.311572+00:00"
+      "lastUpdated": "2026-12-24T17:39:40.528208+00:00"
     },
     {
       "id": "cppc-2437771-1",
@@ -1271,7 +1271,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T16:49:12.311609+00:00"
+      "lastUpdated": "2026-12-24T17:39:40.528235+00:00"
     },
     {
       "id": "cppc-2436904-1",
@@ -1589,7 +1589,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T16:49:12.311646+00:00"
+      "lastUpdated": "2026-12-24T17:39:40.528261+00:00"
     },
     {
       "id": "cppc-2435452-1",
@@ -1907,7 +1907,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T16:49:12.311680+00:00"
+      "lastUpdated": "2026-12-24T17:39:40.528285+00:00"
     },
     {
       "id": "jem-J.26.0154814",
@@ -1927,7 +1927,7 @@
       "latitude": null,
       "longitude": null,
       "geometry": null,
-      "lastUpdated": "2026-12-24T16:49:12.802710+00:00"
+      "lastUpdated": "2026-12-24T17:39:41.302425+00:00"
     }
   ]
 }
