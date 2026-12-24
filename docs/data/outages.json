@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:26:56.783999+00:00",
+  "generatedAt": "2026-12-24T09:28:05.767149+00:00",
   "outages": [
     {
       "id": "cppc-2437723-1",
@@ -317,7 +317,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:55.040579+00:00"
+      "lastUpdated": "2026-12-24T09:28:03.847349+00:00"
     },
     {
       "id": "cppc-2436904-1",
@@ -635,7 +635,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:55.040633+00:00"
+      "lastUpdated": "2026-12-24T09:28:03.847395+00:00"
     },
     {
       "id": "cppc-2435452-1",
@@ -953,7 +953,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:55.040676+00:00"
+      "lastUpdated": "2026-12-24T09:28:03.847425+00:00"
     },
     {
       "id": "cppc-2437742-1",
@@ -1271,7 +1271,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:55.040715+00:00"
+      "lastUpdated": "2026-12-24T09:28:03.847450+00:00"
     },
     {
       "id": "cppc-2437674-1",
@@ -1589,7 +1589,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:55.040749+00:00"
+      "lastUpdated": "2026-12-24T09:28:03.847472+00:00"
     },
     {
       "id": "jem-J.26.0154814",
@@ -1609,7 +1609,7 @@
       "latitude": null,
       "longitude": null,
       "geometry": null,
-      "lastUpdated": "2026-12-24T09:26:55.366322+00:00"
+      "lastUpdated": "2026-12-24T09:28:04.264132+00:00"
     },
     {
       "id": "ue-2074335",
@@ -1623,7 +1623,7 @@
       "postcode": "3193",
       "areaDescription": "BEACH RD",
       "customersAffected": 1,
-      "reportedAt": "2026-12-24T20:26:11",
+      "reportedAt": "2026-12-24T20:27:11",
       "estimatedRestoration": "2026-12-24T23:30:00",
       "crewStatus": null,
       "latitude": -37.994354630908454,
@@ -1891,7 +1891,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:56.783877+00:00"
+      "lastUpdated": "2026-12-24T09:28:05.767065+00:00"
     },
     {
       "id": "ue-2074167",
@@ -1905,7 +1905,7 @@
       "postcode": "3943",
       "areaDescription": "Sorrento",
       "customersAffected": 2,
-      "reportedAt": "2026-12-24T20:26:11",
+      "reportedAt": "2026-12-24T20:27:11",
       "estimatedRestoration": "2026-12-25T00:00:00",
       "crewStatus": null,
       "latitude": -38.348492751739506,
@@ -2173,7 +2173,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:56.783928+00:00"
+      "lastUpdated": "2026-12-24T09:28:05.767110+00:00"
     },
     {
       "id": "ue-2074347",
@@ -2187,7 +2187,7 @@
       "postcode": "3943",
       "areaDescription": "Sorrento",
       "customersAffected": 38,
-      "reportedAt": "2026-12-24T20:26:11",
+      "reportedAt": "2026-12-24T20:27:11",
       "estimatedRestoration": "2026-12-24T23:30:00",
       "crewStatus": null,
       "latitude": -38.34884431733052,
@@ -2455,7 +2455,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T09:26:56.783958+00:00"
+      "lastUpdated": "2026-12-24T09:28:05.767127+00:00"
     }
   ]
 }
