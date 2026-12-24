@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:20:42.220685+00:00",
+  "generatedAt": "2026-12-24T20:11:07.097942+00:00",
   "outages": [
     {
       "id": "cppc-2437776-1",
@@ -317,7 +317,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T19:20:40.391239+00:00"
+      "lastUpdated": "2026-12-24T20:11:04.471603+00:00"
     },
     {
       "id": "cppc-2437767-1",
@@ -635,7 +635,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T19:20:40.391278+00:00"
+      "lastUpdated": "2026-12-24T20:11:04.471642+00:00"
     },
     {
       "id": "cppc-2437757-1",
@@ -644,14 +644,14 @@
       "state": "VIC",
       "distributor": "CitiPower",
       "type": "unplanned",
-      "status": "Under investigation",
+      "status": "Crews Attending",
       "suburb": "WINDSOR",
       "postcode": "3181",
       "areaDescription": "THE AVENUE, WINDSOR",
       "customersAffected": 1,
       "reportedAt": "2026-12-24T21:51:00",
       "estimatedRestoration": "2026-12-25T09:30:00",
-      "crewStatus": "Outage Reported",
+      "crewStatus": "Crews Attending",
       "latitude": -37.856221242272476,
       "longitude": 144.99754143021192,
       "geometry": {
@@ -953,7 +953,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T19:20:40.391304+00:00"
+      "lastUpdated": "2026-12-24T20:11:04.471668+00:00"
     },
     {
       "id": "cppc-2437771-1",
@@ -1271,7 +1271,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T19:20:40.391327+00:00"
+      "lastUpdated": "2026-12-24T20:11:04.471689+00:00"
     },
     {
       "id": "cppc-2436904-1",
@@ -1589,7 +1589,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T19:20:40.391347+00:00"
+      "lastUpdated": "2026-12-24T20:11:04.471707+00:00"
     },
     {
       "id": "cppc-2435452-1",
@@ -1907,7 +1907,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T19:20:40.391367+00:00"
+      "lastUpdated": "2026-12-24T20:11:04.471725+00:00"
     },
     {
       "id": "jem-J.26.0154814",
@@ -1927,7 +1927,7 @@
       "latitude": null,
       "longitude": null,
       "geometry": null,
-      "lastUpdated": "2026-12-24T19:20:40.977767+00:00"
+      "lastUpdated": "2026-12-24T20:11:05.132910+00:00"
     },
     {
       "id": "jem-J.26.0154832",
@@ -2065,7 +2065,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-24T19:20:40.977797+00:00"
+      "lastUpdated": "2026-12-24T20:11:05.132937+00:00"
     }
   ]
 }
