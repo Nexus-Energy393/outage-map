@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:19:39.705198+00:00",
+  "generatedAt": "2026-12-25T20:10:05.245235+00:00",
   "outages": [
     {
       "id": "cppc-2437966-1",
@@ -61,7 +61,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T19:19:37.470599+00:00"
+      "lastUpdated": "2026-12-25T20:10:03.512642+00:00"
     },
     {
       "id": "cppc-2437965-1",
@@ -379,27 +379,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T19:19:37.470635+00:00"
-    },
-    {
-      "id": "cppc-2437964-1",
-      "source": "Powercor",
-      "sourceUrl": "https://www.powercor.com.au/power-outages-and-emergencies/live-outage-map/",
-      "state": "VIC",
-      "distributor": "Powercor",
-      "type": "unplanned",
-      "status": "Crews Attending",
-      "suburb": "KERRIE",
-      "postcode": "3434",
-      "areaDescription": "SHANNONS LANE, KERRIE",
-      "customersAffected": 1,
-      "reportedAt": "2026-12-26T04:56:00",
-      "estimatedRestoration": "2026-12-26T09:00:00",
-      "crewStatus": "Crews Attending",
-      "latitude": null,
-      "longitude": null,
-      "geometry": null,
-      "lastUpdated": "2026-12-25T19:19:37.470665+00:00"
+      "lastUpdated": "2026-12-25T20:10:03.512679+00:00"
     },
     {
       "id": "cppc-2436904-1",
@@ -717,7 +697,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T19:19:37.470685+00:00"
+      "lastUpdated": "2026-12-25T20:10:03.512704+00:00"
     },
     {
       "id": "cppc-2435452-1",
@@ -1035,7 +1015,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T19:19:37.470703+00:00"
+      "lastUpdated": "2026-12-25T20:10:03.512726+00:00"
     }
   ]
 }
