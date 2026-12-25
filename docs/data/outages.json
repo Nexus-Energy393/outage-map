@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:10:46.162039+00:00",
+  "generatedAt": "2026-12-25T22:01:25.009011+00:00",
   "outages": [
     {
       "id": "cppc-2437966-1",
@@ -8,14 +8,14 @@
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Crews Attending",
+      "status": "Under investigation",
       "suburb": "WEIR VIEWS",
       "postcode": "3338",
       "areaDescription": "MIDGARD ROAD, WEIR VIEWS",
       "customersAffected": 46,
       "reportedAt": "2026-12-26T05:16:00",
       "estimatedRestoration": "2026-12-26T10:30:00",
-      "crewStatus": "Crews Attending",
+      "crewStatus": "Outage Reported",
       "latitude": -37.72258774114228,
       "longitude": 144.57041556350947,
       "geometry": {
@@ -61,7 +61,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T21:10:43.778594+00:00"
+      "lastUpdated": "2026-12-25T22:01:22.826294+00:00"
     },
     {
       "id": "cppc-2437965-1",
@@ -70,14 +70,14 @@
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Crews Attending",
+      "status": "Under investigation",
       "suburb": "WEIR VIEWS",
       "postcode": "3338",
       "areaDescription": "NOVA STREET, WEIR VIEWS",
       "customersAffected": 18,
       "reportedAt": "2026-12-26T05:16:00",
       "estimatedRestoration": "2026-12-26T10:30:00",
-      "crewStatus": "Crews Attending",
+      "crewStatus": "Outage Reported",
       "latitude": -37.72080910408262,
       "longitude": 144.57109316158196,
       "geometry": {
@@ -379,7 +379,77 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T21:10:43.778630+00:00"
+      "lastUpdated": "2026-12-25T22:01:22.826352+00:00"
+    },
+    {
+      "id": "cppc-2437982-1",
+      "source": "Powercor",
+      "sourceUrl": "https://www.powercor.com.au/power-outages-and-emergencies/live-outage-map/",
+      "state": "VIC",
+      "distributor": "Powercor",
+      "type": "unplanned",
+      "status": "Crews Attending",
+      "suburb": "DAYLESFORD",
+      "postcode": "3460",
+      "areaDescription": "RAGLAN STREET, DAYLESFORD",
+      "customersAffected": 96,
+      "reportedAt": "2026-12-26T08:25:00",
+      "estimatedRestoration": "2026-12-26T11:30:00",
+      "crewStatus": "Crews Attending",
+      "latitude": -37.33989290789159,
+      "longitude": 144.14389560598497,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              144.141466668584,
+              -37.3410133281906
+            ],
+            [
+              144.141912090906,
+              -37.341021863815
+            ],
+            [
+              144.148624839762,
+              -37.340346985055
+            ],
+            [
+              144.148625426001,
+              -37.3403314913723
+            ],
+            [
+              144.148699434968,
+              -37.3383754157924
+            ],
+            [
+              144.146370796517,
+              -37.3383192259697
+            ],
+            [
+              144.142751445738,
+              -37.3382318002341
+            ],
+            [
+              144.14104553084,
+              -37.3382787271391
+            ],
+            [
+              144.140946411875,
+              -37.3408914077181
+            ],
+            [
+              144.14094235206,
+              -37.3409984133306
+            ],
+            [
+              144.141466668584,
+              -37.3410133281906
+            ]
+          ]
+        ]
+      },
+      "lastUpdated": "2026-12-25T22:01:22.826387+00:00"
     },
     {
       "id": "cppc-2436904-1",
@@ -697,7 +767,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T21:10:43.778655+00:00"
+      "lastUpdated": "2026-12-25T22:01:22.826428+00:00"
     },
     {
       "id": "cppc-2435452-1",
@@ -1015,7 +1085,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T21:10:43.778677+00:00"
+      "lastUpdated": "2026-12-25T22:01:22.826463+00:00"
     },
     {
       "id": "ue-2074458",
@@ -1029,8 +1099,8 @@
       "postcode": "3977",
       "areaDescription": "FLETCHER RD",
       "customersAffected": 1,
-      "reportedAt": "2026-12-26T08:10:11",
-      "estimatedRestoration": "2026-12-26T04:00:00",
+      "reportedAt": "2026-12-26T09:01:11",
+      "estimatedRestoration": "2026-12-26T11:30:00",
       "crewStatus": null,
       "latitude": -38.15817127618685,
       "longitude": 145.26740703455695,
@@ -1297,7 +1367,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T21:10:46.161999+00:00"
+      "lastUpdated": "2026-12-25T22:01:25.008962+00:00"
     }
   ]
 }
