@@ -1,6 +1,80 @@
 {
-  "generatedAt": "2026-12-25T06:06:56.999473+00:00",
+  "generatedAt": "2026-12-25T06:57:31.953612+00:00",
   "outages": [
+    {
+      "id": "cppc-F-16422-i",
+      "source": "CitiPower",
+      "sourceUrl": "https://www.citipower.com.au/power-outages-and-emergencies/live-outage-map/",
+      "state": "VIC",
+      "distributor": "CitiPower",
+      "type": "unplanned",
+      "status": "Partially Restored",
+      "suburb": "BRUNSWICK",
+      "postcode": "3056",
+      "areaDescription": "PERCY STREET, BRUNSWICK",
+      "customersAffected": 435,
+      "reportedAt": "2026-12-25T17:08:00",
+      "estimatedRestoration": "2026-12-25T19:00:00",
+      "crewStatus": "Partially Restored",
+      "latitude": -37.762497038622676,
+      "longitude": 144.9540841745199,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              144.95396667914,
+              -37.7649642499527
+            ],
+            [
+              144.958312884016,
+              -37.7644609735559
+            ],
+            [
+              144.958337222142,
+              -37.7633716411744
+            ],
+            [
+              144.956537963353,
+              -37.7601219173706
+            ],
+            [
+              144.955378980162,
+              -37.7599832391028
+            ],
+            [
+              144.955083719197,
+              -37.7599781141518
+            ],
+            [
+              144.954349265812,
+              -37.759965362768
+            ],
+            [
+              144.950993516602,
+              -37.7607951029875
+            ],
+            [
+              144.949887336549,
+              -37.7628173117451
+            ],
+            [
+              144.949871172278,
+              -37.7636065819585
+            ],
+            [
+              144.952324675848,
+              -37.7649357187521
+            ],
+            [
+              144.95396667914,
+              -37.7649642499527
+            ]
+          ]
+        ]
+      },
+      "lastUpdated": "2026-12-25T06:57:29.479269+00:00"
+    },
     {
       "id": "cppc-2436904-1",
       "source": "Powercor",
@@ -317,7 +391,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T06:06:55.018271+00:00"
+      "lastUpdated": "2026-12-25T06:57:29.479302+00:00"
     },
     {
       "id": "cppc-2435452-1",
@@ -635,7 +709,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T06:06:55.018318+00:00"
+      "lastUpdated": "2026-12-25T06:57:29.479325+00:00"
     },
     {
       "id": "jem-J.26.0154845",
@@ -817,7 +891,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T06:06:55.528191+00:00"
+      "lastUpdated": "2026-12-25T06:57:30.018553+00:00"
     },
     {
       "id": "ue-2074425",
@@ -831,7 +905,7 @@
       "postcode": "3145",
       "areaDescription": "BURKE RD",
       "customersAffected": 1,
-      "reportedAt": "2026-12-25T17:06:11",
+      "reportedAt": "2026-12-25T17:57:10",
       "estimatedRestoration": "2026-12-25T21:00:00",
       "crewStatus": null,
       "latitude": -37.87037336423337,
@@ -1099,7 +1173,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-25T06:06:56.999425+00:00"
+      "lastUpdated": "2026-12-25T06:57:31.953580+00:00"
     }
   ]
 }
