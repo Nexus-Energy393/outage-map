@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:02:57.683421+00:00",
+  "generatedAt": "2026-12-27T19:53:21.028435+00:00",
   "outages": [
     {
       "id": "cppc-2438413-1",
@@ -14,7 +14,7 @@
       "areaDescription": "MAGGS LANE, LONGLEA",
       "customersAffected": 1,
       "reportedAt": "2026-12-28T00:17:00",
-      "estimatedRestoration": "2026-12-28T05:30:00",
+      "estimatedRestoration": "2026-12-28T09:30:00",
       "crewStatus": "Outage Reported",
       "latitude": -36.75881997198134,
       "longitude": 144.43209176592194,
@@ -317,7 +317,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-27T19:02:56.015802+00:00"
+      "lastUpdated": "2026-12-27T19:53:18.891238+00:00"
     },
     {
       "id": "cppc-2438418-1",
@@ -635,7 +635,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-27T19:02:56.015858+00:00"
+      "lastUpdated": "2026-12-27T19:53:18.891271+00:00"
     },
     {
       "id": "cppc-2436904-1",
@@ -953,7 +953,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-27T19:02:56.015903+00:00"
+      "lastUpdated": "2026-12-27T19:53:18.891294+00:00"
     },
     {
       "id": "cppc-F-16300-i.1",
@@ -1271,7 +1271,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-27T19:02:56.015942+00:00"
+      "lastUpdated": "2026-12-27T19:53:18.891313+00:00"
     },
     {
       "id": "ue-174495",
@@ -1285,7 +1285,7 @@
       "postcode": "3170",
       "areaDescription": "Mulgrave",
       "customersAffected": 2,
-      "reportedAt": "2026-12-28T06:02:15",
+      "reportedAt": "2026-12-28T06:53:15",
       "estimatedRestoration": "2026-12-28T17:30:00",
       "crewStatus": null,
       "latitude": -37.912102917790854,
@@ -1553,7 +1553,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-27T19:02:57.683370+00:00"
+      "lastUpdated": "2026-12-27T19:53:21.028396+00:00"
     }
   ]
 }
