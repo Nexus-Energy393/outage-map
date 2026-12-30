@@ -475,6 +475,7 @@
       const stamp = (Array.isArray(j) ? null : j.generatedAt) || null;
       if (stamp !== state.lastUpdated) announce("Outage data updated. " + state.all.length + " outages loaded.");
       state.lastUpdated = stamp;
+      renderSourceNote(Array.isArray(j) ? null : j.sources);
     } catch (err) {
       state.all = [];
       state.lastUpdated = null;
@@ -482,6 +483,33 @@
       announce("Outage feed unavailable.");
     }
     applyFilters();
+  }
+
+  // When a distributor's listing could not be read, say so. Without this the
+  // map shows that network as having no outages, which is not what we know.
+  function renderSourceNote(sources) {
+    const el = document.getElementById("nx-source-note");
+    if (!el) return;
+    const down = Object.keys(sources || {}).map(function (k) { return sources[k]; })
+      .filter(function (s) { return s && s.ok === false && s.label; });
+    el.textContent = "";
+    if (!down.length) { el.hidden = true; return; }
+    down.forEach(function (s, i) {
+      if (i) el.appendChild(document.createTextNode(" "));
+      el.appendChild(document.createTextNode(
+        s.label + " outages are missing from this map: that listing could not be read at the last update. "
+      ));
+      if (s.page) {
+        const a = document.createElement("a");
+        a.href = s.page;
+        a.target = "_blank";
+        a.rel = "nofollow noopener";
+        a.textContent = "Check " + s.label + "'s own outage page";
+        el.appendChild(a);
+        el.appendChild(document.createTextNode("."));
+      }
+    });
+    el.hidden = false;
   }
 
   function initMap() {

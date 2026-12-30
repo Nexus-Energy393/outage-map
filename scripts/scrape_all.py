@@ -20,18 +20,31 @@ ADAPTERS = [
     ("unitedenergy", unitedenergy.fetch),
 ]
 
+# What each feed covers and where a visitor can check it themselves. Used in
+# the "sources" block of outages.json when a feed cannot be read.
+SOURCE_INFO = {
+    "powercor": ("Powercor and CitiPower", "https://www.powercor.com.au/power-outages-and-emergencies/live-outage-map/"),
+    "jemena": ("Jemena", "https://poweroutages.jemena.com.au/"),
+    "ausnet": ("AusNet", "https://www.outagetracker.com.au/"),
+    "unitedenergy": ("United Energy", "https://www.unitedenergy.com.au/outage-map/"),
+}
+
 
 def main() -> int:
     all_records: list[dict] = []
     failures: list[str] = []
+    sources: dict[str, dict] = {}
 
     for name, fetch in ADAPTERS:
+        label, page = SOURCE_INFO.get(name, (name, ""))
         try:
             recs = fetch() or []
             all_records.extend(recs)
+            sources[name] = {"label": label, "page": page, "ok": True, "count": len(recs)}
             log("scrape_all", f"{name}: {len(recs)} records")
         except Exception as e:  # noqa: BLE001 - we want broad isolation per source
             failures.append(name)
+            sources[name] = {"label": label, "page": page, "ok": False, "count": 0, "error": str(e)[:200]}
             log("scrape_all", f"{name} FAILED: {e}")
             traceback.print_exc(file=sys.stderr)
 
@@ -45,7 +58,7 @@ def main() -> int:
         seen.add(rid)
         unique.append(r)
 
-    write_outages(unique)
+    write_outages(unique, sources=sources)
     log("scrape_all", f"total {len(unique)} records across {len(ADAPTERS) - len(failures)}/{len(ADAPTERS)} sources")
 
     # Exit non-zero only if EVERY source failed - partial success is still useful.

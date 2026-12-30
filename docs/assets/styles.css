@@ -235,3 +235,6 @@ a{color:inherit}
 @media (max-width: 960px){
   .nx-embedded .nx-map{height:420px;min-height:0}
 }
+.nx-source-note{margin:10px 0 0;padding:10px 12px;font-size:14px;line-height:1.45;color:#1E2224;background:#FFF6E5;border-left:4px solid #B76E00;border-radius:4px}
+.nx-source-note[hidden]{display:none}
+.nx-source-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}

@@ -125,10 +125,21 @@ def make_record(
     }
 
 
-def write_outages(outages: Iterable[dict], out_path: Path = OUT_PATH) -> None:
-    """Write the aggregated outages.json file in the shape the frontend expects."""
+def write_outages(
+    outages: Iterable[dict],
+    out_path: Path = OUT_PATH,
+    sources: dict[str, dict] | None = None,
+) -> None:
+    """Write the aggregated outages.json file in the shape the frontend expects.
+
+    ``sources`` records, per distributor feed, whether this run could read it.
+    The map and the WordPress list use it to say plainly when a distributor is
+    missing, instead of showing its outages as "none". Readers that do not know
+    the key ignore it.
+    """
     payload = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "sources": sources or {},
         "outages": list(outages),
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
