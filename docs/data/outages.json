@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:34:11.811023+00:00",
+  "generatedAt": "2026-12-31T10:35:55.700967+00:00",
   "sources": {
     "powercor": {
       "label": "Powercor and CitiPower",
@@ -344,7 +344,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T10:34:09.546633+00:00"
+      "lastUpdated": "2026-12-31T10:35:53.763921+00:00"
     },
     {
       "id": "cppc-2440201-1",
@@ -662,7 +662,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T10:34:09.546688+00:00"
+      "lastUpdated": "2026-12-31T10:35:53.763966+00:00"
     },
     {
       "id": "cppc-2440786-1",
@@ -980,7 +980,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T10:34:09.546728+00:00"
+      "lastUpdated": "2026-12-31T10:35:53.763994+00:00"
     },
     {
       "id": "cppc-2440779-1",
@@ -1000,7 +1000,7 @@
       "latitude": null,
       "longitude": null,
       "geometry": null,
-      "lastUpdated": "2026-12-31T10:34:09.546751+00:00"
+      "lastUpdated": "2026-12-31T10:35:53.764008+00:00"
     },
     {
       "id": "ue-2075125",
@@ -1014,7 +1014,7 @@
       "postcode": "3175",
       "areaDescription": "HAMMOND RD",
       "customersAffected": 1,
-      "reportedAt": "2026-12-31T21:34:09",
+      "reportedAt": "2026-12-31T21:35:09",
       "estimatedRestoration": "2026-12-29T18:00:00",
       "crewStatus": null,
       "latitude": -38.01866749934441,
@@ -1282,7 +1282,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T10:34:11.810937+00:00"
+      "lastUpdated": "2026-12-31T10:35:55.700918+00:00"
     },
     {
       "id": "ue-2075836",
@@ -1296,7 +1296,7 @@
       "postcode": "3912",
       "areaDescription": "GOMMS RD",
       "customersAffected": 1,
-      "reportedAt": "2026-12-31T21:34:09",
+      "reportedAt": "2026-12-31T21:35:09",
       "estimatedRestoration": "2026-12-31T23:00:00",
       "crewStatus": null,
       "latitude": -38.2136787371034,
@@ -1564,7 +1564,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T10:34:11.810999+00:00"
+      "lastUpdated": "2026-12-31T10:35:55.700948+00:00"
     }
   ]
 }
