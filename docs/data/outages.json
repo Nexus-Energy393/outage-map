@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:40:53.645766+00:00",
+  "generatedAt": "2026-12-31T05:31:13.650586+00:00",
   "sources": {
     "powercor": {
       "label": "Powercor and CitiPower",
@@ -344,7 +344,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267004+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531453+00:00"
     },
     {
       "id": "cppc-2440201-1",
@@ -662,7 +662,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267053+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531511+00:00"
     },
     {
       "id": "cppc-2440677-1",
@@ -980,7 +980,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267084+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531553+00:00"
     },
     {
       "id": "cppc-2440710-1",
@@ -989,14 +989,14 @@
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Under investigation",
+      "status": "Crews Attending",
       "suburb": "BLACK HILL",
       "postcode": "3350",
       "areaDescription": "PEEL STREET, NORTH, BALLARAT",
       "customersAffected": 1,
       "reportedAt": "2026-12-31T13:53:00",
       "estimatedRestoration": "Unknown",
-      "crewStatus": "Outage Reported",
+      "crewStatus": "Crews Attending",
       "latitude": -37.550305364222794,
       "longitude": 143.86633215451795,
       "geometry": {
@@ -1298,7 +1298,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267109+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531588+00:00"
     },
     {
       "id": "cppc-2440733-1",
@@ -1616,7 +1616,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267131+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531621+00:00"
     },
     {
       "id": "cppc-2440681-1",
@@ -1934,7 +1934,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267151+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531652+00:00"
     },
     {
       "id": "cppc-2440696-1",
@@ -2252,7 +2252,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267170+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531681+00:00"
     },
     {
       "id": "cppc-2440726-1",
@@ -2261,14 +2261,14 @@
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Under investigation",
+      "status": "Crews Attending",
       "suburb": "NELSON",
       "postcode": "3292",
       "areaDescription": "CASUARINA GROVE, NELSON",
       "customersAffected": 1,
       "reportedAt": "2026-12-31T14:39:00",
       "estimatedRestoration": "Unknown",
-      "crewStatus": "Outage Reported",
+      "crewStatus": "Crews Attending",
       "latitude": -38.03758877263247,
       "longitude": 141.007041144184,
       "geometry": {
@@ -2570,7 +2570,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:51.267199+00:00"
+      "lastUpdated": "2026-12-31T05:31:11.531719+00:00"
     },
     {
       "id": "ue-2075125",
@@ -2584,7 +2584,7 @@
       "postcode": "3175",
       "areaDescription": "HAMMOND RD",
       "customersAffected": 1,
-      "reportedAt": "2026-12-31T15:40:09",
+      "reportedAt": "2026-12-31T16:31:09",
       "estimatedRestoration": "2026-12-29T18:00:00",
       "crewStatus": null,
       "latitude": -38.01866749934441,
@@ -2852,7 +2852,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:53.645616+00:00"
+      "lastUpdated": "2026-12-31T05:31:13.650432+00:00"
     },
     {
       "id": "ue-2075813",
@@ -2866,8 +2866,8 @@
       "postcode": "3150",
       "areaDescription": "Wheelers Hill",
       "customersAffected": 4,
-      "reportedAt": "2026-12-31T15:40:09",
-      "estimatedRestoration": "2026-12-31T20:00:00",
+      "reportedAt": "2026-12-31T16:31:09",
+      "estimatedRestoration": "2026-12-31T20:30:00",
       "crewStatus": null,
       "latitude": -37.9117415436505,
       "longitude": 145.18081576634552,
@@ -3134,7 +3134,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:53.645667+00:00"
+      "lastUpdated": "2026-12-31T05:31:13.650480+00:00"
     },
     {
       "id": "ue-2075776",
@@ -3148,7 +3148,7 @@
       "postcode": "3106",
       "areaDescription": "TUCKERS RD",
       "customersAffected": 1,
-      "reportedAt": "2026-12-31T15:40:09",
+      "reportedAt": "2026-12-31T16:31:09",
       "estimatedRestoration": "2026-12-31T19:30:00",
       "crewStatus": null,
       "latitude": -37.76868878931718,
@@ -3416,7 +3416,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T04:40:53.645688+00:00"
+      "lastUpdated": "2026-12-31T05:31:13.650512+00:00"
     }
   ]
 }
