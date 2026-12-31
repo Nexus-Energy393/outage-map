@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:48:28.578559+00:00",
+  "generatedAt": "2026-12-31T20:39:09.704955+00:00",
   "sources": {
     "powercor": {
       "label": "Powercor and CitiPower",
@@ -344,7 +344,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T19:48:27.005622+00:00"
+      "lastUpdated": "2026-12-31T20:39:07.641947+00:00"
     },
     {
       "id": "cppc-2440201-1",
@@ -662,7 +662,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T19:48:27.005683+00:00"
+      "lastUpdated": "2026-12-31T20:39:07.641989+00:00"
     },
     {
       "id": "cppc-2440796-1",
@@ -980,7 +980,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T19:48:27.005726+00:00"
+      "lastUpdated": "2026-12-31T20:39:07.642018+00:00"
     },
     {
       "id": "cppc-2440772-1",
@@ -989,14 +989,14 @@
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Under investigation",
+      "status": "Crews Attending",
       "suburb": "BALINTORE",
       "postcode": "3249",
       "areaDescription": "DELANEYS ROAD, BALINTORE",
       "customersAffected": 1,
       "reportedAt": "2026-12-31T19:40:00",
       "estimatedRestoration": "Unknown",
-      "crewStatus": "Outage Reported",
+      "crewStatus": "Crews Attending",
       "latitude": -38.30340866161813,
       "longitude": 143.55092226082192,
       "geometry": {
@@ -1298,27 +1298,27 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T19:48:27.005785+00:00"
+      "lastUpdated": "2026-12-31T20:39:07.642040+00:00"
     },
     {
-      "id": "cppc-2440837-1",
+      "id": "cppc-2440811-1",
       "source": "Powercor",
       "sourceUrl": "https://www.powercor.com.au/power-outages-and-emergencies/live-outage-map/",
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Crews Attending",
-      "suburb": "KYABRAM",
-      "postcode": "3620",
-      "areaDescription": "MACGREGOR ROAD, KYABRAM",
-      "customersAffected": 2,
-      "reportedAt": "2027-01-01T06:18:00",
+      "status": "Under investigation",
+      "suburb": "KERRIE",
+      "postcode": "3434",
+      "areaDescription": "SHANNONS LANE, KERRIE",
+      "customersAffected": 1,
+      "reportedAt": "2027-01-01T00:16:00",
       "estimatedRestoration": "Unknown",
-      "crewStatus": "Crews Attending",
+      "crewStatus": "Outage Reported",
       "latitude": null,
       "longitude": null,
       "geometry": null,
-      "lastUpdated": "2026-12-31T19:48:27.005813+00:00"
+      "lastUpdated": "2026-12-31T20:39:07.642054+00:00"
     },
     {
       "id": "cppc-2440814-1",
@@ -1327,14 +1327,14 @@
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Under investigation",
+      "status": "Crews Attending",
       "suburb": "DIMBOOLA",
       "postcode": "3414",
       "areaDescription": "HOPE STREET, DIMBOOLA",
       "customersAffected": 1,
       "reportedAt": "2027-01-01T00:18:00",
       "estimatedRestoration": "2027-01-01T09:00:00",
-      "crewStatus": "Outage Reported",
+      "crewStatus": "Crews Attending",
       "latitude": -36.44766035077886,
       "longitude": 142.02538891167296,
       "geometry": {
@@ -1636,7 +1636,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T19:48:27.005850+00:00"
+      "lastUpdated": "2026-12-31T20:39:07.642075+00:00"
     },
     {
       "id": "cppc-2440813-1",
@@ -1645,14 +1645,14 @@
       "state": "VIC",
       "distributor": "Powercor",
       "type": "unplanned",
-      "status": "Under investigation",
+      "status": "Crews Attending",
       "suburb": "PORTLAND",
       "postcode": "3305",
       "areaDescription": "DUREN COURT, PORTLAND",
       "customersAffected": 1,
       "reportedAt": "2027-01-01T00:16:00",
-      "estimatedRestoration": "2027-01-01T09:00:00",
-      "crewStatus": "Outage Reported",
+      "estimatedRestoration": "2027-01-01T10:00:00",
+      "crewStatus": "Crews Attending",
       "latitude": -38.3611235261037,
       "longitude": 141.61269000617693,
       "geometry": {
@@ -1954,7 +1954,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T19:48:27.005883+00:00"
+      "lastUpdated": "2026-12-31T20:39:07.642094+00:00"
     },
     {
       "id": "ue-2075125",
@@ -1968,7 +1968,7 @@
       "postcode": "3175",
       "areaDescription": "HAMMOND RD",
       "customersAffected": 1,
-      "reportedAt": "2027-01-01T06:48:09",
+      "reportedAt": "2027-01-01T07:39:08",
       "estimatedRestoration": "2026-12-29T18:00:00",
       "crewStatus": null,
       "latitude": -38.01866749934441,
@@ -2236,7 +2236,7 @@
           ]
         ]
       },
-      "lastUpdated": "2026-12-31T19:48:28.578511+00:00"
+      "lastUpdated": "2026-12-31T20:39:09.704896+00:00"
     }
   ]
 }
