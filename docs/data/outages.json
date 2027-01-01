@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:51:08.907317+00:00",
+  "generatedAt": "2027-01-01T04:04:42.231541+00:00",
   "sources": {
     "powercor": {
       "label": "Powercor and CitiPower",
@@ -344,7 +344,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T03:51:07.234671+00:00"
+      "lastUpdated": "2027-01-01T04:04:40.323344+00:00"
     },
     {
       "id": "cppc-2440867-1",
@@ -662,7 +662,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T03:51:07.234714+00:00"
+      "lastUpdated": "2027-01-01T04:04:40.323398+00:00"
     },
     {
       "id": "cppc-2440815-1",
@@ -980,7 +980,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T03:51:07.234745+00:00"
+      "lastUpdated": "2027-01-01T04:04:40.323441+00:00"
     },
     {
       "id": "cppc-2440897-1",
@@ -995,7 +995,7 @@
       "areaDescription": "CENTENARY AVENUE, MELTON",
       "customersAffected": 1,
       "reportedAt": "2027-01-01T11:21:00",
-      "estimatedRestoration": "2027-01-01T15:30:00",
+      "estimatedRestoration": "2027-01-01T17:30:00",
       "crewStatus": "Crews Attending",
       "latitude": -37.67393549720052,
       "longitude": 144.57641693626695,
@@ -1298,7 +1298,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T03:51:07.234772+00:00"
+      "lastUpdated": "2027-01-01T04:04:40.323479+00:00"
     },
     {
       "id": "cppc-2440922-1",
@@ -1616,7 +1616,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T03:51:07.234798+00:00"
+      "lastUpdated": "2027-01-01T04:04:40.323513+00:00"
     },
     {
       "id": "ue-2075125",
@@ -1630,7 +1630,7 @@
       "postcode": "3175",
       "areaDescription": "HAMMOND RD",
       "customersAffected": 1,
-      "reportedAt": "2027-01-01T14:50:08",
+      "reportedAt": "2027-01-01T15:04:08",
       "estimatedRestoration": "2026-12-29T18:00:00",
       "crewStatus": null,
       "latitude": -38.01866749934441,
@@ -1898,7 +1898,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T03:51:08.907255+00:00"
+      "lastUpdated": "2027-01-01T04:04:42.231498+00:00"
     }
   ]
 }
