@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:13:26.388729+00:00",
+  "generatedAt": "2027-01-01T20:32:22.226347+00:00",
   "sources": {
     "powercor": {
       "label": "Powercor and CitiPower",
@@ -344,7 +344,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464356+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087690+00:00"
     },
     {
       "id": "cppc-2441023-1",
@@ -359,7 +359,7 @@
       "areaDescription": "TURSULI DRIVE, TRUGANINA",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T02:38:00",
-      "estimatedRestoration": "2027-01-02T08:00:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.763745853498826,
       "longitude": 144.680295647656,
@@ -662,7 +662,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464407+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087726+00:00"
     },
     {
       "id": "cppc-2441040-1",
@@ -677,7 +677,7 @@
       "areaDescription": "FENCEPOST DRIVE, TRUGANINA",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T03:27:00",
-      "estimatedRestoration": "2027-01-02T08:00:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.752714595854,
       "longitude": 144.67343945697596,
@@ -980,7 +980,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464441+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087751+00:00"
     },
     {
       "id": "cppc-2441066-1",
@@ -995,7 +995,7 @@
       "areaDescription": "TURSULI DRIVE, TRUGANINA",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T06:29:00",
-      "estimatedRestoration": "2027-01-02T08:00:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.763844832439055,
       "longitude": 144.68027585700997,
@@ -1298,7 +1298,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464469+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087771+00:00"
     },
     {
       "id": "cppc-2441067-1",
@@ -1313,7 +1313,7 @@
       "areaDescription": "TURSULI DRIVE, TRUGANINA",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T06:29:00",
-      "estimatedRestoration": "2027-01-02T08:00:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.76406016543611,
       "longitude": 144.6797673916919,
@@ -1616,7 +1616,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464495+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087789+00:00"
     },
     {
       "id": "cppc-2441068-1",
@@ -1631,7 +1631,7 @@
       "areaDescription": "TURSULI DRIVE, TRUGANINA",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T06:29:00",
-      "estimatedRestoration": "2027-01-02T08:00:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.76416653126852,
       "longitude": 144.679746109354,
@@ -1934,7 +1934,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464551+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087806+00:00"
     },
     {
       "id": "cppc-2441069-1",
@@ -1949,7 +1949,7 @@
       "areaDescription": "FENCEPOST DRIVE, TRUGANINA",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T06:30:00",
-      "estimatedRestoration": "2027-01-02T08:00:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.752311247564805,
       "longitude": 144.673523061387,
@@ -2252,7 +2252,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464588+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087822+00:00"
     },
     {
       "id": "cppc-2441070-1",
@@ -2267,7 +2267,7 @@
       "areaDescription": "FENCEPOST DRIVE, TRUGANINA",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T06:30:00",
-      "estimatedRestoration": "2027-01-02T08:00:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.7526034894336,
       "longitude": 144.67346248162895,
@@ -2570,7 +2570,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464633+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087846+00:00"
     },
     {
       "id": "cppc-2441061-1",
@@ -2888,7 +2888,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464670+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087864+00:00"
     },
     {
       "id": "cppc-2440922-1",
@@ -2903,7 +2903,7 @@
       "areaDescription": "NORTH ROAD, WERRIBEE",
       "customersAffected": 3,
       "reportedAt": "2027-01-01T14:10:00",
-      "estimatedRestoration": "2027-01-01T21:30:00",
+      "estimatedRestoration": "2027-01-03T16:00:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.89514436804163,
       "longitude": 144.6860113964079,
@@ -3206,7 +3206,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464704+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087880+00:00"
     },
     {
       "id": "cppc-2441055-1",
@@ -3221,7 +3221,7 @@
       "areaDescription": "LAHARUM STREET, EYNESBURY",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T04:25:00",
-      "estimatedRestoration": "2027-01-02T08:30:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.787289643815356,
       "longitude": 144.53559387176796,
@@ -3524,7 +3524,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464737+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087895+00:00"
     },
     {
       "id": "cppc-2441071-1",
@@ -3539,7 +3539,7 @@
       "areaDescription": "CHERRYPOOL CRESCENT, EYNESBURY",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T06:31:00",
-      "estimatedRestoration": "2027-01-02T08:30:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.78750723243626,
       "longitude": 144.5362512791609,
@@ -3842,7 +3842,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464769+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087910+00:00"
     },
     {
       "id": "cppc-2441072-1",
@@ -3857,7 +3857,7 @@
       "areaDescription": "CHERRYPOOL CRESCENT, EYNESBURY",
       "customersAffected": 1,
       "reportedAt": "2027-01-02T06:31:00",
-      "estimatedRestoration": "2027-01-02T08:30:00",
+      "estimatedRestoration": "2027-01-02T16:30:00",
       "crewStatus": "Partially Restored",
       "latitude": -37.78752473664875,
       "longitude": 144.53641171637395,
@@ -4160,7 +4160,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:24.464807+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.087926+00:00"
     },
     {
       "id": "jem-J.27.0155110",
@@ -4180,7 +4180,7 @@
       "latitude": null,
       "longitude": null,
       "geometry": null,
-      "lastUpdated": "2027-01-01T20:13:25.006478+00:00"
+      "lastUpdated": "2027-01-01T20:32:20.603532+00:00"
     },
     {
       "id": "ue-174182",
@@ -4194,7 +4194,7 @@
       "postcode": "3195",
       "areaDescription": "MILLS RD",
       "customersAffected": 1,
-      "reportedAt": "2027-01-02T07:13:15",
+      "reportedAt": "2027-01-02T07:32:15",
       "estimatedRestoration": "2027-01-02T15:30:00",
       "crewStatus": null,
       "latitude": -37.99347954889056,
@@ -4462,7 +4462,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:26.388641+00:00"
+      "lastUpdated": "2027-01-01T20:32:22.226247+00:00"
     },
     {
       "id": "ue-2075125",
@@ -4476,7 +4476,7 @@
       "postcode": "3175",
       "areaDescription": "HAMMOND RD",
       "customersAffected": 1,
-      "reportedAt": "2027-01-02T07:13:09",
+      "reportedAt": "2027-01-02T07:32:10",
       "estimatedRestoration": "2026-12-29T18:00:00",
       "crewStatus": null,
       "latitude": -38.01866749934441,
@@ -4744,7 +4744,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:26.388679+00:00"
+      "lastUpdated": "2027-01-01T20:32:22.226274+00:00"
     },
     {
       "id": "ue-2075951",
@@ -4758,8 +4758,8 @@
       "postcode": "3944",
       "areaDescription": "CYPRESS CT",
       "customersAffected": 1,
-      "reportedAt": "2027-01-02T07:13:09",
-      "estimatedRestoration": "2027-01-02T10:30:00",
+      "reportedAt": "2027-01-02T07:32:10",
+      "estimatedRestoration": "2027-01-02T11:30:00",
       "crewStatus": null,
       "latitude": -38.326642874757205,
       "longitude": 144.72030607884548,
@@ -5026,7 +5026,7 @@
           ]
         ]
       },
-      "lastUpdated": "2027-01-01T20:13:26.388697+00:00"
+      "lastUpdated": "2027-01-01T20:32:22.226287+00:00"
     }
   ]
 }
